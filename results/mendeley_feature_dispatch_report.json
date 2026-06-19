@@ -1,0 +1,64 @@
+{
+  "best_input": "results/mendeley_broad_best_safe_variant_per_cell.csv",
+  "summary_input": "results/mendeley_real_iq_broad_summary.csv",
+  "constraint": {
+    "evm_limit": 0.2,
+    "max_worse_share": 0.25,
+    "material_gain_pp": 2.0
+  },
+  "feature_sets": {
+    "moments_only": [
+      "median_gamma3_re",
+      "median_gamma4_re",
+      "median_gamma3_im",
+      "median_gamma4_im",
+      "abs_gamma3_mean",
+      "gamma4_mean",
+      "gamma4_abs_mean",
+      "gamma4_min"
+    ],
+    "moments_channel": [
+      "median_gamma3_re",
+      "median_gamma4_re",
+      "median_gamma3_im",
+      "median_gamma4_im",
+      "abs_gamma3_mean",
+      "gamma4_mean",
+      "gamma4_abs_mean",
+      "gamma4_min",
+      "channel"
+    ],
+    "moments_channel_snr": [
+      "median_gamma3_re",
+      "median_gamma4_re",
+      "median_gamma3_im",
+      "median_gamma4_im",
+      "abs_gamma3_mean",
+      "gamma4_mean",
+      "gamma4_abs_mean",
+      "gamma4_min",
+      "channel",
+      "snr_scaled"
+    ]
+  },
+  "best_method": {
+    "feature_set": "guarded:moments_channel|fallback:fast_output_diff_d1_b0.05",
+    "k": 3,
+    "cells": 84,
+    "exact_match_rate": 0.44047619047619047,
+    "safe_cells": 84,
+    "material_gain_cells": 41,
+    "oracle_material_gain_cells": 46,
+    "median_predicted_DeltaB_pp": 1.6077440281056288,
+    "median_oracle_DeltaB_pp": 2.8436657681940702,
+    "median_regret_DeltaB_pp": 0.0,
+    "mean_regret_DeltaB_pp": 0.7265037511632064,
+    "max_predicted_evm": 0.1988530717116534,
+    "max_share_worse": 0.2,
+    "median_runtime_ratio": 0.8431013717987228
+  },
+  "outputs": {
+    "loocv": "results/mendeley_feature_dispatch_loocv.csv",
+    "summary": "results/mendeley_feature_dispatch_summary.csv"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "seed": 2026,
+  "method": {
+    "decision": "theta_is_kernel_vector_h",
+    "method_name": "PMM regression Volterra candidate",
+    "theta": "h in y[n] = <h, Phi(x_n)> + eps[n]",
+    "estimating_equation": "Phi^T psi((y - Phi h)/sigma) = 0",
+    "scope": "candidate implementation for PMM2/PMM3 residual-score equations; not yet a proof of spectral optimality"
+  },
+  "G3_non_gaussian_payoff": {
+    "status": "FAIL",
+    "passing_scenarios": [],
+    "required_passing_scenarios": 2
+  },
+  "G4_structured_non_regression": {
+    "status": "PASS",
+    "ofdm_median_mmse_DeltaB": 0.0,
+    "ofdm_median_pmm_DeltaB": 0.0,
+    "ofdm_median_mmse_DeltaEta": 0.0,
+    "ofdm_median_pmm_DeltaEta": 0.0
+  },
+  "G5_robustness": {
+    "status": "FAIL",
+    "passing_cells": 1,
+    "total_cells": 6
+  },
+  "G6_complexity": {
+    "status": "FAIL",
+    "max_median_runtime_ratio": 6.468625949965993
+  }
+}

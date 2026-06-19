@@ -1,0 +1,32 @@
+{
+  "seed": 2026,
+  "G0_source_replication": {
+    "status": "FAIL",
+    "sign_matches": 1,
+    "total": 4,
+    "strict_tolerance_pp": 3.0,
+    "note": "Synthetic MMSE-compensation harness; not tuned to force VOTTP signs."
+  },
+  "G1_feature_dimension": {
+    "status": "PASS",
+    "checked_memories": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+    ]
+  },
+  "G2_gaussian_control": {
+    "status": "PASS",
+    "gamma3": -0.023583297907535022,
+    "gamma4": -0.0128515903811941,
+    "dispatch_mode": "MMSE_GAUSSIAN_FALLBACK"
+  },
+  "D1": {
+    "decision": "not_full_pmm_yet",
+    "method_name": "moment-cumulant weighted Volterra candidate",
+    "reason": "theta, F_S(theta), and b(theta) remain to be specified for a full PMM claim"
+  }
+}

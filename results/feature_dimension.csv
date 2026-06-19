@@ -1,0 +1,7 @@
+memory,expected_without_bias,expected_with_bias,observed_columns,rows,pass
+1,2,3,3,128,True
+2,5,6,6,127,True
+3,9,10,10,126,True
+4,14,15,15,125,True
+5,20,21,21,124,True
+7,35,36,36,122,True

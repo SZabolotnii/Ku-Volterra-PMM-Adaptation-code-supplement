@@ -1,0 +1,131 @@
+{
+  "summary_input": "results/mendeley_real_iq_summary.csv",
+  "runs_input": "results/mendeley_real_iq_runs.csv",
+  "constraint": {
+    "evm_limit": 0.2,
+    "max_worse_share": 0.25,
+    "material_gain_pp": 2.0
+  },
+  "cells": 28,
+  "safe_material_gain_cells": 14,
+  "safe_weak_gain_cells": 14,
+  "no_safe_variant_cells": 0,
+  "median_best_safe_DeltaB_pp": 2.047056363477198,
+  "median_best_safe_DeltaEta_pp": 2.1033218959898736,
+  "max_best_safe_evm": 0.1979441786998257,
+  "selected_variant_counts": {
+    "fast_output_diff_d1_b1": 9,
+    "fast_output_diff_d1_b0.2": 8,
+    "fast_output_diff_d3_b0.005": 5,
+    "fast_output_diff_d1_b0.1": 2,
+    "fast_output_diff_d2_b0.1": 1,
+    "fast_output_diff_d3_b0.02": 1,
+    "fast_output_diff_d3_b1": 1,
+    "fast_residual_diff_d2_b0.2": 1
+  },
+  "dispatch_by_mod_code": [
+    {
+      "mod_code": 0,
+      "dispatch_variant": "fast_output_diff_d1_b0.1",
+      "majority_share": 0.5,
+      "cells": 4,
+      "material_gain_cells": 0,
+      "median_best_cell_DeltaB_pp": 0.3459480241824048,
+      "median_dispatch_cell_DeltaB_pp": 0.24664807766557326,
+      "max_best_cell_evm": 0.1979441786998257,
+      "max_dispatch_cell_evm": 0.1949367130835897,
+      "penalty_mode": "output_diff",
+      "diff_order": 1,
+      "base_strength": 0.1
+    },
+    {
+      "mod_code": 1,
+      "dispatch_variant": "fast_output_diff_d1_b0.2",
+      "majority_share": 0.75,
+      "cells": 4,
+      "material_gain_cells": 4,
+      "median_best_cell_DeltaB_pp": 2.6632866069192964,
+      "median_dispatch_cell_DeltaB_pp": 2.358906525573196,
+      "max_best_cell_evm": 0.1804446181515638,
+      "max_dispatch_cell_evm": 0.1804446181515638,
+      "penalty_mode": "output_diff",
+      "diff_order": 1,
+      "base_strength": 0.2
+    },
+    {
+      "mod_code": 2,
+      "dispatch_variant": "fast_output_diff_d1_b1",
+      "majority_share": 0.5,
+      "cells": 4,
+      "material_gain_cells": 2,
+      "median_best_cell_DeltaB_pp": 2.304286799413316,
+      "median_dispatch_cell_DeltaB_pp": 4.488859570381313,
+      "max_best_cell_evm": 0.1756887895027886,
+      "max_dispatch_cell_evm": 0.0695863176826178,
+      "penalty_mode": "output_diff",
+      "diff_order": 1,
+      "base_strength": 1.0
+    },
+    {
+      "mod_code": 3,
+      "dispatch_variant": "fast_output_diff_d1_b1",
+      "majority_share": 0.5,
+      "cells": 4,
+      "material_gain_cells": 2,
+      "median_best_cell_DeltaB_pp": 5.3563524190070595,
+      "median_dispatch_cell_DeltaB_pp": 5.3563524190070595,
+      "max_best_cell_evm": 0.1722514891558972,
+      "max_dispatch_cell_evm": 0.0941172539549986,
+      "penalty_mode": "output_diff",
+      "diff_order": 1,
+      "base_strength": 1.0
+    },
+    {
+      "mod_code": 4,
+      "dispatch_variant": "fast_output_diff_d3_b0.005",
+      "majority_share": 0.5,
+      "cells": 4,
+      "material_gain_cells": 2,
+      "median_best_cell_DeltaB_pp": 3.0200228299864906,
+      "median_dispatch_cell_DeltaB_pp": 0.2464516408634598,
+      "max_best_cell_evm": 0.1656621825319503,
+      "max_dispatch_cell_evm": 0.148904805082514,
+      "penalty_mode": "output_diff",
+      "diff_order": 3,
+      "base_strength": 0.005
+    },
+    {
+      "mod_code": 5,
+      "dispatch_variant": "fast_output_diff_d1_b1",
+      "majority_share": 1.0,
+      "cells": 4,
+      "material_gain_cells": 4,
+      "median_best_cell_DeltaB_pp": 22.376688285676412,
+      "median_dispatch_cell_DeltaB_pp": 22.376688285676412,
+      "max_best_cell_evm": 0.1184639757997004,
+      "max_dispatch_cell_evm": 0.1184639757997004,
+      "penalty_mode": "output_diff",
+      "diff_order": 1,
+      "base_strength": 1.0
+    },
+    {
+      "mod_code": 6,
+      "dispatch_variant": "fast_output_diff_d3_b0.005",
+      "majority_share": 0.75,
+      "cells": 4,
+      "material_gain_cells": 0,
+      "median_best_cell_DeltaB_pp": 0.0987175489202463,
+      "median_dispatch_cell_DeltaB_pp": 0.0990099009900991,
+      "max_best_cell_evm": 0.1301906718371131,
+      "max_dispatch_cell_evm": 0.1301906718371131,
+      "penalty_mode": "output_diff",
+      "diff_order": 3,
+      "base_strength": 0.005
+    }
+  ],
+  "outputs": {
+    "best_safe_variant_per_cell": "results/mendeley_best_safe_variant_per_cell.csv",
+    "dispatch_by_mod_code": "results/mendeley_dispatch_by_mod_code.csv",
+    "dispatch_by_mod_channel": "results/mendeley_dispatch_by_mod_channel.csv"
+  }
+}

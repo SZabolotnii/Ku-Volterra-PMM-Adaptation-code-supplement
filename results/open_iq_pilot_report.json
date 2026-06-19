@@ -1,0 +1,55 @@
+{
+  "seed": 2026,
+  "n_scenarios": 5,
+  "n_variants": 29,
+  "n_seeds_per_scenario": 12,
+  "n_runs": 1740,
+  "method_note": "Controlled complex-IQ pilot using public-dataset-like signal families; real HDF5/SigMF dataset ingestion is the next validation layer.",
+  "distortion_guard": "median candidate MSE must be <= 1.25x MMSE for pilot pass",
+  "outputs": {
+    "runs": "results/open_iq_pilot_runs.csv",
+    "summary": "results/open_iq_pilot_summary.csv",
+    "ranking": "results/open_iq_pilot_ranking.csv"
+  },
+  "top_variants": [
+    {
+      "variant": "fast_residual_diff_d2_b0.01",
+      "spectral_pass_cells": 0,
+      "distortion_pass_cells": 5,
+      "total_cells": 5,
+      "median_improvement_DeltaB_pp": 0.0,
+      "median_improvement_DeltaEta_pp": 0.0,
+      "max_median_mse_ratio": 1.0018534801340349,
+      "max_share_spectral_worse": 0.0,
+      "max_median_runtime_ratio": 1.2264073080689233,
+      "passes_open_iq_pilot": false,
+      "comparison_score": -0.07985516674379474
+    },
+    {
+      "variant": "fast_residual_diff_d2_b0.02",
+      "spectral_pass_cells": 0,
+      "distortion_pass_cells": 5,
+      "total_cells": 5,
+      "median_improvement_DeltaB_pp": 0.0,
+      "median_improvement_DeltaEta_pp": 0.0,
+      "max_median_mse_ratio": 1.005655064329394,
+      "max_share_spectral_worse": 0.0,
+      "max_median_runtime_ratio": 1.1870850902171677,
+      "passes_open_iq_pilot": false,
+      "comparison_score": -0.11590489780479837
+    },
+    {
+      "variant": "fast_output_diff_d1_b0.005",
+      "spectral_pass_cells": 0,
+      "distortion_pass_cells": 5,
+      "total_cells": 5,
+      "median_improvement_DeltaB_pp": 0.0,
+      "median_improvement_DeltaEta_pp": 0.0,
+      "max_median_mse_ratio": 1.0129165751167042,
+      "max_share_spectral_worse": 0.0,
+      "max_median_runtime_ratio": 1.016264101754736,
+      "passes_open_iq_pilot": false,
+      "comparison_score": -0.17997895625477867
+    }
+  ]
+}

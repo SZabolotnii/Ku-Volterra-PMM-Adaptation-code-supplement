@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Ku-Volterra-PMM-Adaptation-code-supplement: reproduction package for a spectral-structural adaptation criterion for nonlinear systems with memory in the Kunchenko stochastic-polynomial basis"
+authors:
+  - family-names: Zabolotnii
+    given-names: Serhii V.
+    affiliation: "Cherkasy State Business College / State Research Institute of Armament and Military Equipment Testing and Certification, Cherkasy, Ukraine"
+  - family-names: Haponenko
+    given-names: H. M.
+    affiliation: "State Research Institute of Armament and Military Equipment Testing and Certification, Cherkasy, Ukraine"
+  - family-names: Chepynoha
+    given-names: A. V.
+    affiliation: "Cherkasy State Technological University, Cherkasy, Ukraine"
+license: MIT
+repository-code: "https://github.com/SZabolotnii/Ku-Volterra-PMM-Adaptation-code-supplement"
+preferred-citation:
+  type: article
+  title: "Spectral-Structural Criterion for Adaptation of Nonlinear Systems with Memory in the Basis of Kunchenko Stochastic Polynomials"
+  authors:
+    - family-names: Zabolotnii
+      given-names: Serhii V.
+    - family-names: Haponenko
+      given-names: H. M.
+    - family-names: Chepynoha
+      given-names: A. V.
+  journal: "Cybernetics and Systems Analysis"
+  year: 2026
+  notes: "Manuscript, under review."

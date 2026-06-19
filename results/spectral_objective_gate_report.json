@@ -1,0 +1,35 @@
+{
+  "seed": 2026,
+  "method": {
+    "decision": "theta_is_kernel_vector_h_with_spectral_proxy",
+    "method_name": "spectral-objective Volterra-PMM candidate",
+    "theta": "h in y[n] = <h, Phi(x_n)> + eps[n]",
+    "objective": "min_h sum_f w_f |FFT(Phi h - clean)_f|^2 + lambda ||h||^2",
+    "spectral_proxy": "w_f increases above the clean-reference B_eff cutoff",
+    "scope": "candidate D1 linked to spectral leakage; still empirical, not a proof of PMM optimality"
+  },
+  "G3_non_gaussian_payoff": {
+    "status": "PASS",
+    "passing_scenarios": [
+      "chisquare_filtered_noise",
+      "laplace_filtered_noise"
+    ],
+    "required_passing_scenarios": 2
+  },
+  "G4_structured_non_regression": {
+    "status": "PASS",
+    "ofdm_median_mmse_DeltaB": 0.0,
+    "ofdm_median_spectral_DeltaB": 0.0,
+    "ofdm_median_mmse_DeltaEta": 0.0,
+    "ofdm_median_spectral_DeltaEta": 0.0
+  },
+  "G5_robustness": {
+    "status": "PASS",
+    "passing_cells": 6,
+    "total_cells": 6
+  },
+  "G6_complexity": {
+    "status": "FAIL",
+    "max_median_runtime_ratio": 11.453177831271132
+  }
+}

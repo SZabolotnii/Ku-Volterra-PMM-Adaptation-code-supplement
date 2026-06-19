@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+data/*
+!data/README.md
+# Heavy, regenerable raw per-run dumps — regenerate with the run_* scripts (see README)
+results/*runs*.csv
+figs/*.pdf

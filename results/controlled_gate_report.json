@@ -1,0 +1,29 @@
+{
+  "seed": 2026,
+  "method": {
+    "decision": "not_full_pmm_yet",
+    "method_name": "moment-cumulant weighted Volterra candidate",
+    "reason": "theta, F_S(theta), and b(theta) remain to be specified for a full PMM claim"
+  },
+  "G3_non_gaussian_payoff": {
+    "status": "FAIL",
+    "passing_scenarios": [],
+    "required_passing_scenarios": 2
+  },
+  "G4_structured_non_regression": {
+    "status": "PASS",
+    "ofdm_median_mmse_DeltaB": 0.0,
+    "ofdm_median_mcw_DeltaB": 0.0,
+    "ofdm_median_mmse_DeltaEta": 0.0,
+    "ofdm_median_mcw_DeltaEta": 0.0
+  },
+  "G5_robustness": {
+    "status": "FAIL",
+    "passing_cells": 6,
+    "total_cells": 6
+  },
+  "G6_complexity": {
+    "status": "PASS",
+    "max_median_runtime_ratio": 1.9587527298697005
+  }
+}

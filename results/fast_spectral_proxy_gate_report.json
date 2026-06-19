@@ -1,0 +1,35 @@
+{
+  "seed": 2026,
+  "method": {
+    "decision": "theta_is_kernel_vector_h_with_fast_highpass_proxy",
+    "method_name": "fast high-pass Volterra-PMM spectral proxy",
+    "theta": "h in y[n] = <h, Phi(x_n)> + eps[n]",
+    "objective": "min_h ||Phi h - clean||^2 + rho ||Delta^2(Phi h - clean)||^2 + lambda ||h||^2",
+    "spectral_proxy": "second differences approximate a high-frequency leakage penalty",
+    "scope": "computational approximation to the FFT-weighted spectral objective; empirical candidate, not a proof of PMM optimality"
+  },
+  "G3_non_gaussian_payoff": {
+    "status": "PASS",
+    "passing_scenarios": [
+      "chisquare_filtered_noise",
+      "laplace_filtered_noise"
+    ],
+    "required_passing_scenarios": 2
+  },
+  "G4_structured_non_regression": {
+    "status": "PASS",
+    "ofdm_median_mmse_DeltaB": 0.0,
+    "ofdm_median_fast_DeltaB": 0.0,
+    "ofdm_median_mmse_DeltaEta": 0.0,
+    "ofdm_median_fast_DeltaEta": 0.0
+  },
+  "G5_robustness": {
+    "status": "PASS",
+    "passing_cells": 6,
+    "total_cells": 6
+  },
+  "G6_complexity": {
+    "status": "PASS",
+    "max_median_runtime_ratio": 1.9016966950534204
+  }
+}

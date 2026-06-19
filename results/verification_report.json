@@ -1,0 +1,170 @@
+{
+  "generated_by": "verification/run_all.py",
+  "python": "python3",
+  "seed": 2026,
+  "compiled_modules": [
+    "pmm_volterra.py",
+    "run_all.py",
+    "run_controlled_benchmark.py",
+    "run_fast_spectral_proxy_benchmark.py",
+    "run_pmm_regression_benchmark.py",
+    "run_spectral_objective_benchmark.py",
+    "run_vottp_replication.py",
+    "signal_generators.py",
+    "spectral_metrics.py",
+    "volterra_models.py"
+  ],
+  "script_runs": [
+    {
+      "script": "run_vottp_replication.py",
+      "returncode": 0,
+      "status": "PASS",
+      "stdout_tail": [
+        "  \"G2_gaussian_control\": {",
+        "    \"status\": \"PASS\",",
+        "    \"gamma3\": -0.023583297907535022,",
+        "    \"gamma4\": -0.0128515903811941,",
+        "    \"dispatch_mode\": \"MMSE_GAUSSIAN_FALLBACK\"",
+        "  },",
+        "  \"D1\": {",
+        "    \"decision\": \"not_full_pmm_yet\",",
+        "    \"method_name\": \"moment-cumulant weighted Volterra candidate\",",
+        "    \"reason\": \"theta, F_S(theta), and b(theta) remain to be specified for a full PMM claim\"",
+        "  }",
+        "}"
+      ],
+      "stderr_tail": []
+    },
+    {
+      "script": "run_controlled_benchmark.py",
+      "returncode": 0,
+      "status": "PASS",
+      "stdout_tail": [
+        "    \"ofdm_median_mcw_DeltaEta\": 0.0",
+        "  },",
+        "  \"G5_robustness\": {",
+        "    \"status\": \"FAIL\",",
+        "    \"passing_cells\": 6,",
+        "    \"total_cells\": 6",
+        "  },",
+        "  \"G6_complexity\": {",
+        "    \"status\": \"PASS\",",
+        "    \"max_median_runtime_ratio\": 1.9587527298697005",
+        "  }",
+        "}"
+      ],
+      "stderr_tail": []
+    },
+    {
+      "script": "run_pmm_regression_benchmark.py",
+      "returncode": 0,
+      "status": "PASS",
+      "stdout_tail": [
+        "    \"ofdm_median_pmm_DeltaEta\": 0.0",
+        "  },",
+        "  \"G5_robustness\": {",
+        "    \"status\": \"FAIL\",",
+        "    \"passing_cells\": 1,",
+        "    \"total_cells\": 6",
+        "  },",
+        "  \"G6_complexity\": {",
+        "    \"status\": \"FAIL\",",
+        "    \"max_median_runtime_ratio\": 6.468625949965993",
+        "  }",
+        "}"
+      ],
+      "stderr_tail": []
+    },
+    {
+      "script": "run_spectral_objective_benchmark.py",
+      "returncode": 0,
+      "status": "PASS",
+      "stdout_tail": [
+        "    \"ofdm_median_spectral_DeltaEta\": 0.0",
+        "  },",
+        "  \"G5_robustness\": {",
+        "    \"status\": \"PASS\",",
+        "    \"passing_cells\": 6,",
+        "    \"total_cells\": 6",
+        "  },",
+        "  \"G6_complexity\": {",
+        "    \"status\": \"FAIL\",",
+        "    \"max_median_runtime_ratio\": 11.453177831271132",
+        "  }",
+        "}"
+      ],
+      "stderr_tail": []
+    },
+    {
+      "script": "run_fast_spectral_proxy_benchmark.py",
+      "returncode": 0,
+      "status": "PASS",
+      "stdout_tail": [
+        "    \"ofdm_median_fast_DeltaEta\": 0.0",
+        "  },",
+        "  \"G5_robustness\": {",
+        "    \"status\": \"PASS\",",
+        "    \"passing_cells\": 6,",
+        "    \"total_cells\": 6",
+        "  },",
+        "  \"G6_complexity\": {",
+        "    \"status\": \"PASS\",",
+        "    \"max_median_runtime_ratio\": 1.9016966950534204",
+        "  }",
+        "}"
+      ],
+      "stderr_tail": []
+    }
+  ],
+  "gate_summary": {
+    "G0_source_replication": "FAIL",
+    "G1_feature_dimension": "PASS",
+    "G2_gaussian_control": "PASS",
+    "MCW": {
+      "method": "moment-cumulant weighted Volterra candidate",
+      "G3_non_gaussian_payoff": "FAIL",
+      "G4_structured_non_regression": "PASS",
+      "G5_robustness": "FAIL",
+      "G6_complexity": "PASS",
+      "max_median_runtime_ratio": 1.9587527298697005
+    },
+    "PMM_regression_theta_h": {
+      "method": "PMM regression Volterra candidate",
+      "theta": "h in y[n] = <h, Phi(x_n)> + eps[n]",
+      "estimating_equation": "Phi^T psi((y - Phi h)/sigma) = 0",
+      "G3_non_gaussian_payoff": "FAIL",
+      "G4_structured_non_regression": "PASS",
+      "G5_robustness": "FAIL",
+      "G6_complexity": "FAIL",
+      "max_median_runtime_ratio": 6.468625949965993
+    },
+    "Spectral_objective_theta_h": {
+      "method": "spectral-objective Volterra-PMM candidate",
+      "theta": "h in y[n] = <h, Phi(x_n)> + eps[n]",
+      "objective": "min_h sum_f w_f |FFT(Phi h - clean)_f|^2 + lambda ||h||^2",
+      "G3_non_gaussian_payoff": "PASS",
+      "G4_structured_non_regression": "PASS",
+      "G5_robustness": "PASS",
+      "G6_complexity": "FAIL",
+      "max_median_runtime_ratio": 11.453177831271132
+    },
+    "Fast_spectral_proxy_theta_h": {
+      "method": "fast high-pass Volterra-PMM spectral proxy",
+      "theta": "h in y[n] = <h, Phi(x_n)> + eps[n]",
+      "objective": "min_h ||Phi h - clean||^2 + rho ||Delta^2(Phi h - clean)||^2 + lambda ||h||^2",
+      "G3_non_gaussian_payoff": "PASS",
+      "G4_structured_non_regression": "PASS",
+      "G5_robustness": "PASS",
+      "G6_complexity": "PASS",
+      "max_median_runtime_ratio": 1.9016966950534204
+    }
+  },
+  "interpretation": {
+    "full_online_pmm_spectral_claim_supported": false,
+    "offline_spectral_proxy_supported": true,
+    "fast_highpass_proxy_supported": true,
+    "paper_status": "mixed_diagnostic_result",
+    "reason": "G3 non-Gaussian spectral payoff fails for MCW and residual-score PMM, but passes for the spectral-objective proxy. The FFT spectral proxy fails G6 complexity; the fast high-pass proxy tests whether a cheaper approximation can retain G3/G4/G5 while revisiting G6.",
+    "next_d1_requirement": "If the fast high-pass proxy passes G6, treat it as the online candidate and keep the FFT spectral objective as an offline reference. If it fails, keep the method positioned as offline calibration."
+  }
+}

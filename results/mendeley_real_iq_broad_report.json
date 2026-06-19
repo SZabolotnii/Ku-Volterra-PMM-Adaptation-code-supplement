@@ -1,0 +1,123 @@
+{
+  "seed": 2026,
+  "dataset": "data/mendeley_amr/Real-World IQ Dataset for Automatic Radio Modulati/dataset/subset_test.h5",
+  "dataset_shape_note": "X=(N,1024,2), y_mod=0..6, y_chan={0 clean,1 multipath}, y_snr=dB",
+  "modulation_set_from_dataset_doc": [
+    "BPSK",
+    "QPSK",
+    "QAM",
+    "GMSK",
+    "OFDM",
+    "NBFM",
+    "WBFM"
+  ],
+  "modulation_code_mapping": "not asserted by this script; results use mod_0..mod_6",
+  "selected_frames": 840,
+  "n_variants": 29,
+  "n_runs": 24360,
+  "frames_per_cell": 10,
+  "snrs": [
+    20,
+    22,
+    24,
+    26,
+    28,
+    30
+  ],
+  "channels": [
+    0,
+    1
+  ],
+  "mods": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "memory": 4,
+  "fs": 2400000.0,
+  "guard": {
+    "mse_ratio_limit": 1.25,
+    "evm_limit": 0.2
+  },
+  "outputs": {
+    "runs": "results/mendeley_real_iq_broad_runs.csv",
+    "summary": "results/mendeley_real_iq_broad_summary.csv",
+    "ranking": "results/mendeley_real_iq_broad_ranking.csv"
+  },
+  "top_variants": [
+    {
+      "variant": "fast_output_diff_d3_b1",
+      "spectral_pass_cells": 75,
+      "distortion_pass_cells": 44,
+      "total_cells": 84,
+      "median_improvement_DeltaB_pp": 19.979954547170585,
+      "median_improvement_DeltaEta_pp": 25.42891045407824,
+      "max_median_mse_ratio": 19715165758928.414,
+      "max_median_candidate_evm": 0.905753028901516,
+      "max_share_spectral_worse": 0.3,
+      "max_median_runtime_ratio": 0.9853637672666954,
+      "passes_real_iq_guarded": false,
+      "comparison_score": 21.487703305115318
+    },
+    {
+      "variant": "fast_output_diff_d3_b0.5",
+      "spectral_pass_cells": 68,
+      "distortion_pass_cells": 44,
+      "total_cells": 84,
+      "median_improvement_DeltaB_pp": 12.81999353781532,
+      "median_improvement_DeltaEta_pp": 15.281988237254662,
+      "max_median_mse_ratio": 17689451765836.945,
+      "max_median_candidate_evm": 0.8604284782738139,
+      "max_share_spectral_worse": 0.8,
+      "max_median_runtime_ratio": 1.1473369259316564,
+      "passes_real_iq_guarded": false,
+      "comparison_score": 12.5168819476006
+    },
+    {
+      "variant": "fast_output_diff_d2_b1",
+      "spectral_pass_cells": 76,
+      "distortion_pass_cells": 44,
+      "total_cells": 84,
+      "median_improvement_DeltaB_pp": 8.446965478325115,
+      "median_improvement_DeltaEta_pp": 9.233833493477034,
+      "max_median_mse_ratio": 16314651061018.457,
+      "max_median_candidate_evm": 0.829648081901248,
+      "max_share_spectral_worse": 0.0,
+      "max_median_runtime_ratio": 1.9210565115240141,
+      "passes_real_iq_guarded": false,
+      "comparison_score": 7.0494389419380825
+    },
+    {
+      "variant": "fast_output_diff_d3_b0.2",
+      "spectral_pass_cells": 62,
+      "distortion_pass_cells": 44,
+      "total_cells": 84,
+      "median_improvement_DeltaB_pp": 6.157059978372095,
+      "median_improvement_DeltaEta_pp": 6.564520689736053,
+      "max_median_mse_ratio": 13810164793339.975,
+      "max_median_candidate_evm": 0.7679561656503433,
+      "max_share_spectral_worse": 0.8,
+      "max_median_runtime_ratio": 1.631951206266312,
+      "passes_real_iq_guarded": false,
+      "comparison_score": 4.548585727754273
+    },
+    {
+      "variant": "fast_output_diff_d2_b0.5",
+      "spectral_pass_cells": 73,
+      "distortion_pass_cells": 44,
+      "total_cells": 84,
+      "median_improvement_DeltaB_pp": 4.394812726736555,
+      "median_improvement_DeltaEta_pp": 4.598905987794871,
+      "max_median_mse_ratio": 12970308221826.395,
+      "max_median_candidate_evm": 0.7434994792131869,
+      "max_share_spectral_worse": 0.2,
+      "max_median_runtime_ratio": 1.9184372038619597,
+      "passes_real_iq_guarded": false,
+      "comparison_score": 2.501174668036497
+    }
+  ]
+}
